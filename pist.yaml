@@ -1,0 +1,14 @@
+# path: veri setinin bulunduğu klasör (Colab örneği)
+path: /content/pist
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: yaya_gecidi
+  1: hemzemin_gecit
+  2: tumsek
+  3: sollama_serbest
+  4: cikmaz_yol
+  5: park
+  6: turuncu_arac
+  7: sari_arac

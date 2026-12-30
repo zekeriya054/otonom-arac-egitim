@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+*.avi
+*.mp4
+*.pt
+*.onnx
+*_imx_model/
+runs/
+ham/
+pist/
+pist_v*/
