@@ -46,4 +46,4 @@ Bu hafta ne yapacağınızı görmek için aşağıdaki tablodan haftanızı aç
 
 Kurulum: `python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt`
 
-Diğer sayfalar: [Model eğitimi](MODEL_EGITIMI.md) · [Mevcut koddaki sorunlar](MEVCUT_KOD.md)
+Diğer sayfa: [Model eğitimi](MODEL_EGITIMI.md)

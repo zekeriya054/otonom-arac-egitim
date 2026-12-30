@@ -23,7 +23,7 @@ Pi, STM32'ye seri porttan `M1:hız` ve `M2:hız` gönderir (M1 sol, M2 sağ, -10
 - [ ] `raspi-config` ile seri konsolu kapatın, seri donanımı açın.
 - [ ] `/boot/firmware/config.txt` dosyasına `dtoverlay=disable-bt` ekleyip yeniden başlatın.
 - [ ] Önce `motor_test.py --kuru`, sonra `motor_test.py --sol 25 --sag 25 --sure 2`
-- [ ] STM32 kodundaki sol motor pinlerini düzeltin ve geri yönü deneyin.
+- [ ] STM32'de `M1:hız` ve `M2:hız` komutlarını okuyup motorları sürün; ileri, geri ve durmayı iki motorda da deneyin.
 - [ ] STM32'ye **zaman aşımı** ekleyin: 300 ms komut gelmezse iki motor da dursun.
 
 ## Takılırsanız

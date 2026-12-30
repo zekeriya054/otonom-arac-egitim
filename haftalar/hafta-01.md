@@ -22,7 +22,7 @@ Bu hafta herkes aynı araçları kullanabilir hâle gelir ve eldeki parçaların
 - [ ] Bir karede beyaz çizgiyi eşikleyerek ayırın.
 
 ## Kontrol ve entegrasyon
-- [ ] [Mevcut kod notlarını](../MEVCUT_KOD.md) okuyun ve her maddeyi kodda bulun.
+- [ ] Python'da sınıf ve modül kullanımını küçük bir örnekle çalışın.
 - [ ] `ileri()`, `dur()`, `don()` fonksiyonlarının ne alıp ne döndüreceğini yazın.
 
 ## Takılırsanız
